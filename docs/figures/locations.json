@@ -611,7 +611,7 @@
     {
       "key": "sunvalley_l",
       "station": "Lost-Wood Divide",
-      "triplet": null,
+      "triplet": "601:ID:SNTL",
       "resort": "Sun Valley",
       "variable": "WTEQ",
       "chart_title": "Sun Valley (Lost-Wood Divide)",
@@ -621,7 +621,7 @@
       "lon": -114.26404,
       "nrcs_elev": 7870.0,
       "nrcs_name": "Lost-Wood Divide",
-      "page": "https://nwcc-apps.sc.egov.usda.gov/awdb/site-plots/POR/WTEQ/ID/Lost-Wood%20Divide.csv",
+      "page": "https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=601",
       "data": "https://nwcc-apps.sc.egov.usda.gov/awdb/site-plots/POR/WTEQ/ID/Lost-Wood%20Divide.csv"
     },
     {
