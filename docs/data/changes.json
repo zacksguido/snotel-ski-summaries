@@ -13,12 +13,12 @@
    "region": "alaska",
    "region_name": "ALASKA",
    "variable": "WTEQ",
-   "latest": 8.0,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 1.0,
-   "d5": 1.2,
-   "d7": 1.3
+   "latest": 8.2,
+   "date": "2026-12-07",
+   "d1": 0.2,
+   "d3": 0.2,
+   "d5": 1.1,
+   "d7": 1.5
   },
   {
    "key": "eaglecrest",
@@ -27,12 +27,12 @@
    "region": "alaska",
    "region_name": "ALASKA",
    "variable": "WTEQ",
-   "latest": 3.5,
-   "date": "2026-12-06",
-   "d1": 1.1,
-   "d3": 1.6,
-   "d5": 2.1,
-   "d7": 2.1
+   "latest": 4.0,
+   "date": "2026-12-07",
+   "d1": 0.5,
+   "d3": 1.5,
+   "d5": 2.4,
+   "d7": 2.6
   },
   {
    "key": "revelstoke",
@@ -41,12 +41,12 @@
    "region": "bc",
    "region_name": "BRITISH COLUMBIA",
    "variable": "WTEQ",
-   "latest": 6.8,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 0.1,
-   "d5": 1.2,
-   "d7": 2.0
+   "latest": 7.0,
+   "date": "2026-12-07",
+   "d1": 0.2,
+   "d3": 0.2,
+   "d5": 0.5,
+   "d7": 2.1
   },
   {
    "key": "whistler_n",
@@ -55,12 +55,12 @@
    "region": "bc",
    "region_name": "BRITISH COLUMBIA",
    "variable": "WTEQ",
-   "latest": 9.1,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 0.0,
-   "d5": 0.2,
-   "d7": 0.9
+   "latest": 9.2,
+   "date": "2026-12-07",
+   "d1": 0.1,
+   "d3": 0.1,
+   "d5": 0.3,
+   "d7": 0.7
   },
   {
    "key": "whistler_w",
@@ -69,12 +69,12 @@
    "region": "bc",
    "region_name": "BRITISH COLUMBIA",
    "variable": "WTEQ",
-   "latest": 7.1,
-   "date": "2026-12-06",
-   "d1": 0.1,
-   "d3": -0.1,
-   "d5": 1.1,
-   "d7": 1.6
+   "latest": 7.6,
+   "date": "2026-12-07",
+   "d1": 0.5,
+   "d3": 0.5,
+   "d5": 1.6,
+   "d7": 2.0
   },
   {
    "key": "heavenly",
@@ -83,12 +83,12 @@
    "region": "california",
    "region_name": "CALIFORNIA",
    "variable": "WTEQ",
-   "latest": 4.3,
-   "date": "2026-12-06",
-   "d1": 0.1,
-   "d3": 0.5,
-   "d5": 0.6,
-   "d7": 0.7
+   "latest": 4.2,
+   "date": "2026-12-07",
+   "d1": 0.0,
+   "d3": 0.0,
+   "d5": 0.4,
+   "d7": 0.5
   },
   {
    "key": "kirkwood",
@@ -98,11 +98,11 @@
    "region_name": "CALIFORNIA",
    "variable": "WTEQ",
    "latest": 8.5,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
-   "d3": 0.4,
-   "d5": 0.6,
-   "d7": 1.2
+   "d3": 0.0,
+   "d5": 0.4,
+   "d7": 0.7
   },
   {
    "key": "mammoth",
@@ -112,11 +112,11 @@
    "region_name": "CALIFORNIA",
    "variable": "WTEQ",
    "latest": 6.2,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
-   "d3": 0.7,
-   "d5": 0.9,
-   "d7": 1.2
+   "d3": 0.1,
+   "d5": 0.8,
+   "d7": 1.0
   },
   {
    "key": "palisades",
@@ -125,12 +125,12 @@
    "region": "california",
    "region_name": "CALIFORNIA",
    "variable": "WTEQ",
-   "latest": 9.9,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 1.4,
-   "d5": 1.5,
-   "d7": 3.1
+   "latest": 9.8,
+   "date": "2026-12-07",
+   "d1": -0.1,
+   "d3": 0.0,
+   "d5": 1.3,
+   "d7": 1.9
   },
   {
    "key": "abasin",
@@ -140,9 +140,9 @@
    "region_name": "Colorado (north-central)",
    "variable": "WTEQ",
    "latest": 2.1,
-   "date": "2026-12-06",
-   "d1": 0.2,
-   "d3": 0.4,
+   "date": "2026-12-07",
+   "d1": 0.0,
+   "d3": 0.2,
    "d5": 0.5,
    "d7": 0.6
   },
@@ -154,11 +154,11 @@
    "region_name": "Colorado (north-central)",
    "variable": "WTEQ",
    "latest": 4.5,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
-   "d3": 0.3,
+   "d3": 0.1,
    "d5": 0.6,
-   "d7": 0.6
+   "d7": 0.7
   },
   {
    "key": "copper",
@@ -168,9 +168,9 @@
    "region_name": "Colorado (north-central)",
    "variable": "WTEQ",
    "latest": 1.8,
-   "date": "2026-12-06",
-   "d1": 0.1,
-   "d3": 0.3,
+   "date": "2026-12-07",
+   "d1": 0.0,
+   "d3": 0.1,
    "d5": 0.5,
    "d7": 0.6
   },
@@ -182,9 +182,9 @@
    "region_name": "Colorado (north-central)",
    "variable": "WTEQ",
    "latest": 2.1,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
-   "d3": 0.2,
+   "d3": 0.1,
    "d5": 0.3,
    "d7": 0.3
   },
@@ -195,12 +195,12 @@
    "region": "colorado-north",
    "region_name": "Colorado (north-central)",
    "variable": "WTEQ",
-   "latest": 2.3,
-   "date": "2026-12-06",
-   "d1": 0.2,
-   "d3": 0.4,
-   "d5": 0.6,
-   "d7": 0.7
+   "latest": 2.2,
+   "date": "2026-12-07",
+   "d1": -0.1,
+   "d3": 0.1,
+   "d5": 0.5,
+   "d7": 0.6
   },
   {
    "key": "berthoud",
@@ -210,9 +210,9 @@
    "region_name": "Colorado (north-central)",
    "variable": "WTEQ",
    "latest": 2.7,
-   "date": "2026-12-06",
-   "d1": 0.3,
-   "d3": 0.8,
+   "date": "2026-12-07",
+   "d1": 0.0,
+   "d3": 0.3,
    "d5": 1.1,
    "d7": 1.2
   },
@@ -224,7 +224,7 @@
    "region_name": "Colorado (South-Central)",
    "variable": "WTEQ",
    "latest": 2.7,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
    "d3": 0.1,
    "d5": 0.9,
@@ -237,12 +237,12 @@
    "region": "colorado-south",
    "region_name": "Colorado (South-Central)",
    "variable": "WTEQ",
-   "latest": 5.7,
-   "date": "2026-12-06",
-   "d1": -0.1,
-   "d3": 0.3,
-   "d5": 1.0,
-   "d7": 0.9
+   "latest": 5.5,
+   "date": "2026-12-07",
+   "d1": -0.2,
+   "d3": 0.1,
+   "d5": 0.7,
+   "d7": 0.7
   },
   {
    "key": "telluride",
@@ -251,12 +251,12 @@
    "region": "colorado-south",
    "region_name": "Colorado (South-Central)",
    "variable": "WTEQ",
-   "latest": 10.6,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 0.7,
-   "d5": 1.4,
-   "d7": 1.4
+   "latest": 10.5,
+   "date": "2026-12-07",
+   "d1": -0.1,
+   "d3": 0.5,
+   "d5": 1.3,
+   "d7": 1.3
   },
   {
    "key": "wolfcreek",
@@ -266,10 +266,10 @@
    "region_name": "Colorado (South-Central)",
    "variable": "WTEQ",
    "latest": 12.5,
-   "date": "2026-12-06",
-   "d1": 0.3,
-   "d3": 1.2,
-   "d5": 1.8,
+   "date": "2026-12-07",
+   "d1": 0.0,
+   "d3": 1.1,
+   "d5": 1.9,
    "d7": 1.8
   },
   {
@@ -280,11 +280,11 @@
    "region_name": "IDAHO",
    "variable": "WTEQ",
    "latest": 5.6,
-   "date": "2026-12-06",
-   "d1": -0.1,
+   "date": "2026-12-07",
+   "d1": 0.0,
    "d3": 0.0,
-   "d5": 0.5,
-   "d7": 2.5
+   "d5": 0.1,
+   "d7": 2.0
   },
   {
    "key": "sunvalley_h",
@@ -293,12 +293,12 @@
    "region": "idaho",
    "region_name": "IDAHO",
    "variable": "WTEQ",
-   "latest": 2.2,
-   "date": "2026-12-06",
-   "d1": null,
-   "d3": -0.1,
+   "latest": 2.3,
+   "date": "2026-12-07",
+   "d1": 0.0,
+   "d3": 0.1,
    "d5": 0.1,
-   "d7": 0.4
+   "d7": 0.5
   },
   {
    "key": "sunvalley_l",
@@ -308,11 +308,11 @@
    "region_name": "IDAHO",
    "variable": "WTEQ",
    "latest": 4.5,
-   "date": "2026-12-06",
-   "d1": -0.2,
+   "date": "2026-12-07",
+   "d1": 0.0,
    "d3": 0.1,
-   "d5": 0.2,
-   "d7": 0.8
+   "d5": 0.1,
+   "d7": 0.5
   },
   {
    "key": "bigsky",
@@ -321,11 +321,11 @@
    "region": "montana",
    "region_name": "MONTANA",
    "variable": "WTEQ",
-   "latest": 3.8,
-   "date": "2026-12-06",
+   "latest": 3.9,
+   "date": "2026-12-07",
    "d1": 0.1,
    "d3": 0.4,
-   "d5": 0.4,
+   "d5": 0.5,
    "d7": 0.8
   },
   {
@@ -335,12 +335,12 @@
    "region": "montana",
    "region_name": "MONTANA",
    "variable": "WTEQ",
-   "latest": 1.7,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 0.0,
-   "d5": -0.1,
-   "d7": -0.1
+   "latest": 1.8,
+   "date": "2026-12-07",
+   "d1": 0.1,
+   "d3": 0.1,
+   "d5": 0.1,
+   "d7": 0.0
   },
   {
    "key": "irish",
@@ -349,12 +349,12 @@
    "region": "oregon",
    "region_name": "OREGON",
    "variable": "WTEQ",
-   "latest": 1.1,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 0.6,
-   "d5": 0.9,
-   "d7": 0.6
+   "latest": 1.2,
+   "date": "2026-12-07",
+   "d1": 0.1,
+   "d3": 0.4,
+   "d5": 1.2,
+   "d7": 1.0
   },
   {
    "key": "mckenzie",
@@ -363,12 +363,12 @@
    "region": "oregon",
    "region_name": "OREGON",
    "variable": "WTEQ",
-   "latest": 0.8,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 0.5,
-   "d5": 0.7,
-   "d7": 0.6
+   "latest": 0.9,
+   "date": "2026-12-07",
+   "d1": 0.1,
+   "d3": 0.3,
+   "d5": 0.9,
+   "d7": 0.7
   },
   {
    "key": "roaring",
@@ -378,7 +378,7 @@
    "region_name": "OREGON",
    "variable": "WTEQ",
    "latest": 0.0,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
    "d3": 0.0,
    "d5": 0.0,
@@ -392,11 +392,11 @@
    "region_name": "OREGON",
    "variable": "WTEQ",
    "latest": 0.3,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
    "d3": 0.1,
-   "d5": 0.1,
-   "d7": 0.0
+   "d5": 0.2,
+   "d7": 0.1
   },
   {
    "key": "alta",
@@ -405,12 +405,12 @@
    "region": "utah",
    "region_name": "UTAH",
    "variable": "WTEQ",
-   "latest": 5.4,
-   "date": "2026-12-06",
-   "d1": 0.3,
-   "d3": 1.3,
-   "d5": 1.5,
-   "d7": 1.5
+   "latest": 5.2,
+   "date": "2026-12-07",
+   "d1": -0.2,
+   "d3": 1.1,
+   "d5": 1.2,
+   "d7": 1.3
   },
   {
    "key": "powder",
@@ -420,8 +420,8 @@
    "region_name": "UTAH",
    "variable": "WTEQ",
    "latest": 1.8,
-   "date": "2026-12-06",
-   "d1": 0.5,
+   "date": "2026-12-07",
+   "d1": 0.0,
    "d3": 0.7,
    "d5": 0.5,
    "d7": 0.5
@@ -433,12 +433,12 @@
    "region": "utah",
    "region_name": "UTAH",
    "variable": "WTEQ",
-   "latest": 8.1,
-   "date": "2026-12-06",
-   "d1": 0.6,
-   "d3": 1.7,
-   "d5": 1.8,
-   "d7": 1.9
+   "latest": 8.0,
+   "date": "2026-12-07",
+   "d1": -0.1,
+   "d3": 1.6,
+   "d5": 1.6,
+   "d7": 1.6
   },
   {
    "key": "solitude",
@@ -447,12 +447,12 @@
    "region": "utah",
    "region_name": "UTAH",
    "variable": "WTEQ",
-   "latest": 3.3,
-   "date": "2026-12-06",
-   "d1": 0.4,
-   "d3": 1.1,
-   "d5": 1.1,
-   "d7": 1.1
+   "latest": 3.2,
+   "date": "2026-12-07",
+   "d1": -0.1,
+   "d3": 1.0,
+   "d5": 1.0,
+   "d7": 1.0
   },
   {
    "key": "killington",
@@ -462,7 +462,7 @@
    "region_name": "VERMONT",
    "variable": "SNODAS",
    "latest": 0.0,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
    "d3": 0.0,
    "d5": 0.0,
@@ -476,10 +476,10 @@
    "region_name": "VERMONT",
    "variable": "SNWD",
    "latest": 2.0,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
-   "d3": -2.0,
-   "d5": 0.0,
+   "d3": 0.0,
+   "d5": -2.0,
    "d7": -1.0
   },
   {
@@ -489,12 +489,12 @@
    "region": "vermont",
    "region_name": "VERMONT",
    "variable": "SNWD",
-   "latest": 7.0,
-   "date": "2026-12-05",
-   "d1": 0.0,
+   "latest": 6.0,
+   "date": "2026-12-06",
+   "d1": -1.0,
    "d3": -1.0,
-   "d5": null,
-   "d7": null
+   "d5": -2.0,
+   "d7": -2.0
   },
   {
    "key": "crystal",
@@ -504,11 +504,11 @@
    "region_name": "Washington",
    "variable": "WTEQ",
    "latest": 9.0,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "d1": 0.0,
-   "d3": 0.5,
-   "d5": 0.7,
-   "d7": 2.6
+   "d3": 0.0,
+   "d5": 0.5,
+   "d7": 2.3
   },
   {
    "key": "baker",
@@ -517,11 +517,11 @@
    "region": "washington",
    "region_name": "Washington",
    "variable": "WTEQ",
-   "latest": 0.6,
-   "date": "2026-12-06",
-   "d1": 0.0,
+   "latest": 0.8,
+   "date": "2026-12-07",
+   "d1": 0.2,
    "d3": 0.2,
-   "d5": 0.1,
+   "d5": 0.4,
    "d7": 0.0
   },
   {
@@ -531,12 +531,12 @@
    "region": "washington",
    "region_name": "Washington",
    "variable": "WTEQ",
-   "latest": 2.6,
-   "date": "2026-12-06",
-   "d1": 0.0,
-   "d3": 0.5,
-   "d5": 0.5,
-   "d7": 1.4
+   "latest": 2.5,
+   "date": "2026-12-07",
+   "d1": -0.1,
+   "d3": -0.1,
+   "d5": 0.4,
+   "d7": 0.9
   },
   {
    "key": "jackson",
@@ -546,11 +546,11 @@
    "region_name": "WYOMING",
    "variable": "WTEQ",
    "latest": 4.8,
-   "date": "2026-12-06",
-   "d1": 0.2,
+   "date": "2026-12-07",
+   "d1": 0.0,
    "d3": 0.4,
-   "d5": 0.8,
-   "d7": 1.6
+   "d5": 0.6,
+   "d7": 1.5
   },
   {
    "key": "targhee",
@@ -560,11 +560,11 @@
    "region_name": "WYOMING",
    "variable": "WTEQ",
    "latest": 8.8,
-   "date": "2026-12-06",
-   "d1": 0.2,
-   "d3": 0.3,
-   "d5": 0.9,
-   "d7": 1.7
+   "date": "2026-12-07",
+   "d1": 0.0,
+   "d3": 0.2,
+   "d5": 0.6,
+   "d7": 1.5
   }
  ]
 }
