@@ -27,12 +27,12 @@
    "region": "alaska",
    "region_name": "ALASKA",
    "variable": "WTEQ",
-   "latest": 7.6,
-   "date": "2026-12-14",
-   "d1": 0.4,
-   "d3": 1.6,
-   "d5": 3.0,
-   "d7": 3.6
+   "latest": 7.4,
+   "date": "2026-12-15",
+   "d1": -0.2,
+   "d3": 0.9,
+   "d5": 1.4,
+   "d7": 3.4
   },
   {
    "key": "revelstoke",
@@ -111,12 +111,12 @@
    "region": "california",
    "region_name": "CALIFORNIA",
    "variable": "WTEQ",
-   "latest": 6.2,
-   "date": "2026-12-14",
-   "d1": 0.0,
-   "d3": 0.0,
-   "d5": 0.0,
-   "d7": 0.0
+   "latest": 6.4,
+   "date": "2026-12-15",
+   "d1": 0.2,
+   "d3": 0.2,
+   "d5": 0.2,
+   "d7": 0.2
   },
   {
    "key": "palisades",
@@ -127,7 +127,7 @@
    "variable": "WTEQ",
    "latest": 9.7,
    "date": "2026-12-15",
-   "d1": 0.1,
+   "d1": 0.0,
    "d3": 0.0,
    "d5": 0.0,
    "d7": 0.0
@@ -462,7 +462,7 @@
    "region_name": "VERMONT",
    "variable": "SNODAS",
    "latest": 0.0,
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "d1": 0.0,
    "d3": 0.0,
    "d5": 0.0,
@@ -489,12 +489,12 @@
    "region": "vermont",
    "region_name": "VERMONT",
    "variable": "SNWD",
-   "latest": 10.0,
-   "date": "2026-12-14",
-   "d1": -2.0,
-   "d3": -1.0,
-   "d5": 1.0,
-   "d7": 4.0
+   "latest": 3.0,
+   "date": "2026-12-15",
+   "d1": -7.0,
+   "d3": -8.0,
+   "d5": -8.0,
+   "d7": -4.0
   },
   {
    "key": "crystal",
